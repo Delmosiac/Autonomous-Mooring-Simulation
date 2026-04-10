@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# 仿真输出图片（可选，不传就注释掉）
+*.png
+*.jpg
+
+# 虚拟环境
+vacuum_mooring/
